@@ -4,6 +4,7 @@ public class ForLoop {
         for (int i = 1; i <= 10; i++) { 
             // Loop Body: Prints the current value of i
             System.out.println("Value of  i = : " + i + "  "); 
+        
         } 
     } 
 }
