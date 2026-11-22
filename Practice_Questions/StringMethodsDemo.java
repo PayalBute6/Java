@@ -1,6 +1,5 @@
 // Comprehensive demonstration of essential String methods in Java
 public class StringMethodsDemo {
-
     public static void main(String[] args) {
 
         String text = "  Java Programming Masterclass  ";
