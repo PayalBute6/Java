@@ -1,4 +1,5 @@
 // Demonstration of Inheritance, Method Overriding, and the 'super' Keyword in Java
+
 public class InheritanceDemo {
 
     // Superclass / Parent Class
