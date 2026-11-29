@@ -24,6 +24,7 @@ A comprehensive, organized collection of Java programming solutions, academic la
   - [9. Academic Lab Assignments](#9-academic-lab-assignments)
   - [10. University Practical Slips & Web Tech](#10-university-practical-slips--web-tech)
   - [11. Reference Notes & Question Banks](#11-reference-notes--question-banks)
+  - [12. Quick Practice & Logic Drills](#12-quick-practice--logic-drills)
 - [Prerequisites & Environment](#-prerequisites--environment)
 - [How to Run](#-how-to-run)
   - [1. Compiling & Running Core Java Programs](#1-compiling--running-core-java-programs)
@@ -69,6 +70,7 @@ This repository serves as an all-in-one learning, practice, and reference hub fo
 | [**Assign3/**](Assign3/) | Practical Lab Assignment 3 | Multi-level inheritance, abstract models, interfaces, credit cards, orders, and products. |
 | [**slips/**](slips/) | Practical Exam Slips | Categorized slips (Chapters 1–4 for Java, Chapters 6–8 for Web Tech & ES6 JavaScript). |
 | [**Notes/**](Notes/) | Study Guides & Cheat Sheets | Comprehensive HTML notes on Classes, Inheritance, Interfaces, Exceptions, and JavaFX. |
+| [**Practice_Questions/**](Practice_Questions/) | Quick Practice & Logic Drills | Hands-on programs covering basic I/O, loops, patterns, conditionals, arrays, strings, methods, recursion, OOP, inheritance, interfaces, collections, and lambdas. |
 
 ---
 
@@ -156,6 +158,29 @@ Located in [**Notes/**](Notes/):
   - `Chapter5_User_Interface_with_JavaFX.html`
   - `AbstractClassNotes.html`
   - `all_questions.html` & `selected_slips.html`
+
+#### 12. Quick Practice & Logic Drills
+Located in [**Practice_Questions/**](Practice_Questions/):
+- `First.java`: First basic console output application.
+- `ConditionalsDemo.java`: Decision making with `if-else-if` ladders, ternary operators, and `switch-case`.
+- `ForLoop.java`: Straightforward counting loop demonstration (1 to 10).
+- `LoopsDemo.java`: Side-by-side comparison of `for`, `while`, `do-while`, and enhanced `for-each` loops.
+- `PatternDemo.java`: Common nested-loop patterns (Right-angle star triangle, number pyramid, inverted star triangle).
+- `ArrayBasicsDemo.java`: 1D array operations, element traversal, sum, average, min, and max calculations.
+- `StringMethodsDemo.java`: Core String manipulations (length, trim, charAt, substring, case conversion, replace, and equals vs ==).
+- `MethodsDemo.java`: Method definitions, return types, parameters, and method overloading.
+- `ClassAndObjectDemo.java`: Introductory OOP blueprint, default & parameterized constructors, and object instantiation.
+- `RecursionDemo.java`: Recursive algorithm fundamentals (Factorial, Fibonacci series, and natural number sum).
+- `EncapsulationDemo.java`: Data hiding via private fields, validation rules in setters, and clean transaction handling.
+- `ExceptionHandlingDemo.java`: Robust error management using `try`, `catch`, `finally`, and custom `throw` statements.
+- `InheritanceDemo.java`: Single and hierarchical inheritance, method overriding, and `super` keyword chaining.
+- `InterfaceDemo.java`: Contract definitions with `interface`, `default` methods, and polymorphic shape implementations.
+- `ArrayListDemo.java`: Dynamic array manipulation, insertion, searching, sorting with `Collections.sort()`, and iteration.
+- `HashMapDemo.java`: Key-Value storage, fast lookup, entry traversal, and dictionary mapping.
+- `HashSetDemo.java`: Unique element collections, duplicate removal from lists, and set theory math operations.
+- `StackQueueDemo.java`: LIFO and FIFO data structure implementations using `ArrayDeque` and `LinkedList`.
+- `CustomSortingDemo.java`: Object sorting using `Comparable` (natural ordering) and `Comparator` (custom & lambda ordering).
+- `LambdaDemo.java`: Modern Java functional interfaces (`Predicate`, `Function`, `Consumer`) and lambda expressions.
 
 ---
 
